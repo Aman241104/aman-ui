@@ -1,6 +1,6 @@
 # aman-ui
 
-18 React components with a print-shop character: receipts, tickets, stamps, opening hours, price lists.
+18 React components from my portfolio and from sites I have built: receipts and stamps, scroll stories, a folding box, a record deck, loaders and menus.
 Each one is a single file with its CSS inside. They need React 19 and nothing else. MIT licence.
 
 Live previews, props and code: **https://aman-patel.me/components**
@@ -13,7 +13,11 @@ In a project with a `components.json`:
 npx shadcn@latest add https://aman-patel.me/r/receipt.json
 ```
 
-Or copy the file from `src/` into your project.
+Or copy a file from [`src/`](https://github.com/Aman241104/aman-ui/tree/main/src) into your project. To get all of them:
+
+```bash
+git clone https://github.com/Aman241104/aman-ui
+```
 
 ```jsx
 import Receipt from "@/components/receipt";
