@@ -1,6 +1,6 @@
 # aman-ui
 
-18 React components from my portfolio and from sites I have built: receipts and stamps, scroll stories, a folding box, a record deck, loaders and menus.
+18 React components with a print-shop character: receipts, tickets, stamps, opening hours, price lists.
 Each one is a single file with its CSS inside. They need React 19 and nothing else. MIT licence.
 
 Live previews, props and code: **https://aman-patel.me/components**
